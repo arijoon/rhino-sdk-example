@@ -1,0 +1,17 @@
+{
+  "$schema": "https://dprint.dev/schemas/v0.json",
+
+  "includes": ["**/*.{ts,tsx,json}"],
+  "excludes": ["dist", "node_modules"],
+
+  "plugins": [
+    "https://plugins.dprint.dev/typescript-0.91.2.wasm",
+    "https://plugins.dprint.dev/json-0.17.4.wasm"
+  ],
+
+  "typescript": {
+    "semiColons": "asi"
+  },
+
+  "json": {}
+}

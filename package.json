@@ -1,0 +1,22 @@
+{
+  "name": "rhino-sdk-attempt",
+  "version": "1.0.0",
+  "description": "Example Rhino project",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "run": "tsx index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  },
+  "dependencies": {
+    "@effect/platform-node": "^0.100.0",
+    "@rhino.fi/sdk": "^1.9.0",
+    "effect": "^3.19.3"
+  }
+}
