@@ -2,7 +2,6 @@
   "name": "rhino-sdk-attempt",
   "version": "1.0.0",
   "description": "Example Rhino project",
-  "type": "module",
   "main": "index.js",
   "scripts": {
     "run": "tsx index.ts",
