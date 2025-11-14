@@ -1,0 +1,16 @@
+{
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": "\\.(ts|js|tsx)$",
+        "isAsync": false,
+        "cmd": "dprint fmt ${file}"
+      },
+      {
+        "match": "\\.nix$",
+        "isAsync": false,
+        "cmd": "nixfmt ${file}"
+      }
+    ]
+  },
+}
